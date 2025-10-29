@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Untitled</title>
+    <meta name="author" content="Your Name">
+    <meta name="description" content="Wacky disconnected HTML sketch.">
+
+    <style>
+      /* Wacky body gradient */
+      body {
+        background: linear-gradient(135deg, #FF00FF, #00FFFF, #FFFF00);
+        font-family: 'Comic Sans MS', cursive, sans-serif;
+        color: #FFFFFF;
+        margin: 60px;
+        position: relative;
+      }
+
+      h1 {
+        font-size: 14px;
+        color: #00FF00;
+      }
+
+      a {
+        text-decoration: none;
+        color: #FFAA00;
+        transition: 0.3s;
+      }
+
+      a:hover {
+        color: #FFFFFF;
+        text-shadow: 0 0 10px #FF0000;
+      }
+
+      img {
+        display: block;
+        height: 500px;
+        margin: 400px -50px;
+        cursor: pointer;
+        border-radius: 8px;
+        /* Wobbling image animation */
+        animation: wobble 3s infinite alternate;
+      }
+
+      @keyframes wobble {
+        0% { transform: rotate(-10deg) scale(1); }
+        50% { transform: rotate(10deg) scale(1.1); }
+        100% { transform: rotate(-10deg) scale(1); }
+      }
+
+      /* Emoji jitter */
+      .person {
+        position: absolute;
+        font-size: 24px;
+        cursor: pointer;
+        animation: shake 0.5s infinite alternate;
+      }
+
+      @keyframes shake {
+        0% { transform: translate(0px, 0px); }
+        25% { transform: translate(3px, -3px); }
+        50% { transform: translate(-3px, 3px); }
+        75% { transform: translate(3px, 3px); }
+        100% { transform: translate(-3px, -3px); }
+      }
+
+      .person:hover {
+        transform: scale(1.5);
+        color: #FFFF00;
+      }
+
+      /* Code block wacky style */
+      .code-hover {
+        font-family: monospace;
+        color: #FF00FF;
+        font-size: 12px;
+        margin-top: 40px;
+        background-color: rgba(255,255,255,0.2);
+        padding: 10px;
+        border-radius: 6px;
+        transition: background 0.3s, box-shadow 0.3s;
+      }
+
+      .code-hover:hover {
+        background-color: rgba(255,255,255,0.4);
+        box-shadow: 0 0 15px #00FF00;
+      }
+    </style>
+
+  </head>
+  <body>
+
+    <h1>
+      <font color="#FF0000" style="font-family:'Comic Sans MS'; font-size:14px">user 2053219</font>
+    </h1>
+
+    <p>
+      <span style="color:#FF0000;">Welcome</span>
+      <span style="color:#00FF00;">to</span>
+      <span style="color:#0000FF;">the University</span>
+      <span style="color:#FFFF00;">of</span> Chicago:, where
+      <span style="color:#FF00FF;">fun</span> goes,
+      <span style="color:#00FFFF;">to</span> die, Hyde
+      <a href="#">Park</a> <a href="#">Chicago</a>
+    </p>
+
+    <img 
+      src="https://i.postimg.cc/QMNJz1mP/Screenshot-2025-10-28-at-12-04-19-PM.png" 
+      height="500px" 
+      style="horizontal-align:bottom;margin: 400px -50px">
+
+    <!-- Wacky emojis on ramp -->
+    <span class="person" style="top:480px; left:10px;" title="Person A">👽</span>
+    <span class="person" style="top:470px; left:20px;" title="Person B">🤡</span>
+    <span class="person" style="top:460px; left:32px;" title="Person C">🦄</span>
+    <span class="person" style="top:450px; left:44px;" title="Person D">💀</span>
+
+    <p class="code-hover">
+      &lt;a href="...">&lt;/a&gt; 🔗<br>
+      &lt;img src="...">&lt;/img&gt; 🌐<br>
+      &lt;!-- Everything here is chaotic, disconnected, wacky --&gt;
+    </p>
+
+  </body>
+</html>
